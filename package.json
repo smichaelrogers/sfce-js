@@ -1,0 +1,18 @@
+{
+  "name": "sfce-js",
+  "version": "1.0.0",
+  "description": "Single-Function Chess Engine in JavaScript with alpha-beta/negamax, PV, killer moves, TT, quiescence, and UCI protocol",
+  "main": "engine.js",
+  "scripts": {
+    "start": "node uci.js",
+    "uci": "node uci.js",
+    "test": "node test.js",
+    "elo": "node elo-bench.js"
+  },
+  "bin": {
+    "sfce-js": "./uci.js"
+  },
+  "devDependencies": {
+    "stockfish": "^19.0.2"
+  }
+}
